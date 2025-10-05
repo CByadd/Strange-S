@@ -8,7 +8,7 @@ const Four = () => {
           🍂
         </h1>
         <p className="text-gray-700">
-          I Hope you liked the animation,i known it is bad,i kinda tried but It not did come good,Also Dont react to this,i have planned these weeks ago itself so its an steady move only,Yeah also about Strangers yeah i know what i said,so yes it is good for you ,so dont argue with that,Sorry for spoiling your mood ,this message will sent at the end of day only so but still sorry,also na eduvadhu thapa soli irunda i am very sorry for last time,Happy Birthday Once Again,ok bye take care ✌️
+          I Hope you liked the animation,i known it is bad,i kinda tried but It not did come good,Also Dont react to this,I am involved in the process of resigning the work and giving back the paycheck as i said above,i have planned these weeks ago itself so its an steady move only,Yeah also about Strangers yeah i know what i said,so yes it is good for you ,so dont argue with that,Sorry for spoiling your mood ,this message will sent at the end of day only so but still sorry,also na eduvadhu thapa soli irunda i am very sorry for last time,Happy Birthday Once Again,ok bye take care ✌️
         </p>
         {/* <button className="mt-6 px-4 py-2 rounded-lg bg-pink-200/60 hover:bg-pink-300/60 transition">
           Close
