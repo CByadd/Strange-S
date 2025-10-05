@@ -33,7 +33,7 @@ const Three = () => {
 
         <video
           ref={videoRef}
-          src="https://res.cloudinary.com/dvmuf6jfj/video/upload/v1759674867/Portfolio/1005_1_ss_zlreyl.mp4"
+          src="https://res.cloudinary.com/dvmuf6jfj/video/upload/v1759683713/Portfolio/1005_1_1_ypgmqj.mp4"
           controls
           controlsList="nodownload noremoteplayback"
           disablePictureInPicture
