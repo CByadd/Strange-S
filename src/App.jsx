@@ -104,7 +104,7 @@ if (data) {
           onClick={() => scrollTo("page3")}
           className="mt-10 px-8 py-3 bg-white text-pink-600 font-semibold rounded-xl shadow-md hover:bg-gray-200 active:scale-95 transition-transform"
         >
-          Video ⬇️
+          Video ↓
         </button>
       </section>
 
@@ -118,7 +118,7 @@ if (data) {
           onClick={() => scrollTo("page4")}
           className="mt-10 px-8 py-3 bg-white text-pink-600 font-semibold rounded-xl shadow-md hover:bg-gray-200 active:scale-95 transition-transform"
         >
-          ✉️Message
+          ✉️ Message ↓
         </button>
       </section>
 
