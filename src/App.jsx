@@ -32,29 +32,29 @@ useEffect(() => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
   };
 
-if (!isSamsung) {
-  return (
-    <div className="h-screen flex items-center justify-center bg-gradient-to-br from-pink-200 via-pink-300 to-pink-400">
-      <div className="bg-white/80 backdrop-blur-md rounded-3xl shadow-xl p-12 text-center max-w-md mx-4 animate-fadeIn">
-        <div className="text-6xl mb-6">🚫</div>
-        <h1 className="text-3xl font-extrabold text-pink-700 mb-4">
-          Restricted Area
-        </h1>
-        <p className="text-pink-800 text-lg mb-6">
-          Sorry! This app is not made for you.
-        </p>
-        <button
-          onClick={() => window.location.reload()}
-          className="px-6 py-3 bg-pink-600 text-white font-semibold rounded-full shadow-md hover:bg-pink-700 transition-colors active:scale-95"
-        >
-          Retry
-        </button>
-      </div>
-    </div>
-  );
+// if (!isSamsung) {
+//   return (
+//     <div className="h-screen flex items-center justify-center bg-gradient-to-br from-pink-200 via-pink-300 to-pink-400">
+//       <div className="bg-white/80 backdrop-blur-md rounded-3xl shadow-xl p-12 text-center max-w-md mx-4 animate-fadeIn">
+//         <div className="text-6xl mb-6">🚫</div>
+//         <h1 className="text-3xl font-extrabold text-pink-700 mb-4">
+//           Restricted Area
+//         </h1>
+//         <p className="text-pink-800 text-lg mb-6">
+//           Sorry! This app is not made for you.
+//         </p>
+//         <button
+//           onClick={() => window.location.reload()}
+//           className="px-6 py-3 bg-pink-600 text-white font-semibold rounded-full shadow-md hover:bg-pink-700 transition-colors active:scale-95"
+//         >
+//           Retry
+//         </button>
+//       </div>
+//     </div>
+//   );
 
 
-}
+// }
 
 
 if (data) {
