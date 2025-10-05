@@ -66,7 +66,7 @@ if (data) {
           Restricted Area
         </h1>
         <p className="text-pink-800 text-sm mb-6">
-          Come back later After <span className="text-blue-700">10:00 PM</span>
+          Come back later After 06-10-2025<span className="text-blue-700">10:00 PM</span>
         </p>
       
       </div>
