@@ -8,7 +8,7 @@ const One = () => {
           Hello!
         </h1>
         <p className="text-gray-700 ">
-          This Contains a small message especially made for you,So please read it,lisen it and watch it carefully,it will not take much time,its automated Observed Stack App so it will be closed after the provied time
+          This Contains a small message especially made for you,So please read it,lisen it and watch it carefully,it will not take much time,its automated Observed Stack App so it will be closed after the provied time,Its Device Restriced App,Opening in Other Devices will not be opened
         </p>
         {/* <button className="mt-6 px-4 py-2 rounded-lg bg-pink-200/60 hover:bg-pink-300/60 transition">
           Close
