@@ -7,7 +7,7 @@ import Four from "./Four";
 
 export default function App() {
   const [isSamsung, setIsSamsung] = useState(false);
-  const data = true;
+  const data = false;
 
 useEffect(() => {
   // Check if the device is Samsung
@@ -87,10 +87,24 @@ if (data) {
       >
         <One />
         <button
-          onClick={() => scrollTo("page2")}
+          onClick={() => scrollTo("page4")}
           className="mt-10 px-8 py-3 bg-white text-pink-600 font-semibold rounded-xl shadow-md hover:bg-gray-200 active:scale-95 transition-transform"
         >
-          Next ↓
+          Message ↓
+        </button>
+      </section>
+
+         {/* ===== PAGE 4 ===== */}
+      <section
+        id="page4"
+        className="h-auto snap-start flex flex-col items-center justify-center text-white px-6 text-center transition-all duration-1000 ease-in-out overflow-hidden"
+      >
+        <Four />
+        <button
+          onClick={() => scrollTo("page2")}
+          className="mt-10  mb-10 px-8 py-3 bg-white text-pink-600 font-semibold rounded-xl shadow-md hover:bg-gray-200 active:scale-95 transition-transform"
+        >
+           Next ↓
         </button>
       </section>
 
@@ -108,6 +122,8 @@ if (data) {
         </button>
       </section>
 
+    
+
       {/* ===== PAGE 3 ===== */}
       <section
         id="page3"
@@ -115,26 +131,14 @@ if (data) {
       >
         <Three />
         <button
-          onClick={() => scrollTo("page4")}
-          className="mt-10 px-8 py-3 bg-white text-pink-600 font-semibold rounded-xl shadow-md hover:bg-gray-200 active:scale-95 transition-transform"
-        >
-          ✉️ Message ↓
-        </button>
-      </section>
-
-      {/* ===== PAGE 4 ===== */}
-      <section
-        id="page4"
-        className="h-screen snap-start flex flex-col items-center justify-center text-white px-6 text-center transition-all duration-1000 ease-in-out"
-      >
-        <Four />
-        <button
           onClick={() => scrollTo("page1")}
           className="mt-10 px-8 py-3 bg-white text-pink-600 font-semibold rounded-xl shadow-md hover:bg-gray-200 active:scale-95 transition-transform"
         >
-          Back to Top ↑
+        Back to Top
         </button>
       </section>
+
+     
     </div>
   );
 }
