@@ -7,7 +7,7 @@ import Four from "./Four";
 
 export default function App() {
   const [isSamsung, setIsSamsung] = useState(false);
-  const data = false;
+  const data = true;
 
 useEffect(() => {
   // Check if the device is Samsung
@@ -66,7 +66,7 @@ if (data) {
           Restricted Area
         </h1>
         <p className="text-pink-800 text-sm mb-6">
-          Come back later After 06-10-2025<span className="text-blue-700 ml-1">10:00 PM</span>
+          {/* Come back later After 06-10-2025<span className="text-blue-700 ml-1">10:00 PM</span> */}
         </p>
       
       </div>
