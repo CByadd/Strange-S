@@ -7,7 +7,7 @@ import Four from "./Four";
 
 export default function App() {
   const [isSamsung, setIsSamsung] = useState(false);
-  const data = true;
+  const data = false;
 
 useEffect(() => {
   // Check if the device is Samsung
