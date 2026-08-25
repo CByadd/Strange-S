@@ -149,7 +149,7 @@ export default function Player({ onOpenMessage }) {
           onClick={onOpenMessage}
           className="shrink-0 inline-flex items-center gap-1.5 px-4 py-2.5 bg-white/90 text-pink-600 text-sm font-semibold rounded-full shadow-lg hover:bg-white hover:scale-105 active:scale-95 transition-all"
         >
-          Message
+          Old B&apos;day
           <ArrowRightIcon className="h-4 w-4" />
         </button>
       </header>
