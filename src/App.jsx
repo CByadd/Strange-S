@@ -4,9 +4,11 @@ import One from "./One";
 import Two from "./Two";
 import Three from "./Three";
 import Four from "./Four";
+import Player from "./Player";
 
 export default function App() {
   const [isSamsung, setIsSamsung] = useState(false);
+  const [showMessage, setShowMessage] = useState(false);
   const data = false;
 
 useEffect(() => {
@@ -78,12 +80,21 @@ if (data) {
 
 
 
+  // both views stay mounted — swapping unmounts the <audio> and restarts every animation
   return (
-    <div className="snap-y snap-mandatory h-screen overflow-y-scroll scroll-smooth bg-gradient-to-br from-pink-200 via-pink-250 to-pink-300">
+    <>
+      <div hidden={showMessage}>
+        <Player onOpenMessage={() => setShowMessage(true)} />
+      </div>
+
+      <div
+        hidden={!showMessage}
+        className="snap-y snap-mandatory h-[100dvh] overflow-y-scroll scroll-smooth bg-gradient-to-br from-pink-200 via-pink-250 to-pink-300"
+      >
       {/* ===== PAGE 1 ===== */}
       <section
         id="page1"
-        className="h-screen snap-start flex flex-col items-center justify-center text-white px-6 text-center transition-all duration-1000 ease-in-out"
+        className="h-[100dvh] snap-start flex flex-col items-center justify-center text-white px-4 sm:px-6 text-center transition-all duration-1000 ease-in-out"
       >
         <One />
         <button
@@ -97,7 +108,7 @@ if (data) {
          {/* ===== PAGE 4 ===== */}
       <section
         id="page4"
-        className="h-auto snap-start flex flex-col items-center justify-center text-white px-6 text-center transition-all duration-1000 ease-in-out overflow-hidden"
+        className="h-auto snap-start flex flex-col items-center justify-center text-white px-4 sm:px-6 text-center transition-all duration-1000 ease-in-out overflow-hidden"
       >
         <Four />
         <button
@@ -111,7 +122,7 @@ if (data) {
       {/* ===== PAGE 2 ===== */}
       <section
         id="page2"
-        className="h-screen snap-start flex flex-col items-center justify-center text-white px-6 text-center transition-all duration-1000 ease-in-out"
+        className="h-[100dvh] snap-start flex flex-col items-center justify-center text-white px-4 sm:px-6 text-center transition-all duration-1000 ease-in-out"
       >
         <Two />
         <button
@@ -127,18 +138,17 @@ if (data) {
       {/* ===== PAGE 3 ===== */}
       <section
         id="page3"
-        className="h-screen snap-start flex flex-col items-center justify-center text-white px-6 text-center transition-all duration-1000 ease-in-out"
+        className="h-[100dvh] snap-start flex flex-col items-center justify-center text-white px-4 sm:px-6 text-center transition-all duration-1000 ease-in-out"
       >
         <Three />
         <button
-          onClick={() => scrollTo("page1")}
+          onClick={() => setShowMessage(false)}
           className="mt-10 px-8 py-3 bg-white text-pink-600 font-semibold rounded-xl shadow-md hover:bg-gray-200 active:scale-95 transition-transform"
         >
-        Back to Top
+        ← Back to Player
         </button>
       </section>
-
-     
-    </div>
+      </div>
+    </>
   );
 }

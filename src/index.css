@@ -1,1 +1,78 @@
 @import "tailwindcss";
+
+@keyframes float-up {
+  0%   { transform: translateY(100vh) scale(.6); opacity: 0; }
+  10%  { opacity: .7; }
+  90%  { opacity: .7; }
+  100% { transform: translateY(-10vh) scale(1.1); opacity: 0; }
+}
+@keyframes rise-in {
+  from { transform: translateY(24px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+@keyframes slide-up {
+  from { transform: translateY(100%); }
+  to   { transform: translateY(0); }
+}
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+@keyframes bounce-bar {
+  0%, 100% { transform: scaleY(.3); }
+  50%      { transform: scaleY(1); }
+}
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-6deg); }
+  50%      { transform: rotate(6deg); }
+}
+
+.animate-float-up  { animation: float-up 14s linear infinite; }
+.animate-rise-in   { animation: rise-in .5s cubic-bezier(.22,1,.36,1) both; }
+.animate-slide-up  { animation: slide-up .4s cubic-bezier(.22,1,.36,1) both; }
+.animate-spin-slow { animation: spin-slow 9s linear infinite; }
+.animate-bounce-bar{ animation: bounce-bar .6s ease-in-out infinite; }
+.animate-wiggle    { animation: wiggle 2.5s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
+
+@keyframes ping-slow {
+  0%   { transform: scale(.85); opacity: .5; }
+  70%  { transform: scale(1.35); opacity: 0; }
+  100% { transform: scale(1.35); opacity: 0; }
+}
+.animate-ping-slow { animation: ping-slow 2.6s cubic-bezier(0,0,.2,1) infinite; }
+
+/* ---- album art scene ---- */
+@keyframes sway {
+  0%, 100% { transform: rotate(-8deg) translateY(0); }
+  50%      { transform: rotate(8deg) translateY(-10px); }
+}
+@keyframes leaf-fall {
+  0%   { transform: translateY(-15%) rotate(0deg); opacity: 0; }
+  15%  { opacity: .85; }
+  85%  { opacity: .85; }
+  100% { transform: translateY(320%) rotate(300deg); opacity: 0; }
+}
+@keyframes orbit { to { transform: rotate(360deg); } }
+@keyframes halo {
+  0%, 100% { transform: scale(.9); opacity: .35; }
+  50%      { transform: scale(1.1); opacity: .6; }
+}
+
+.animate-sway      { animation: sway 4.5s ease-in-out infinite; }
+.animate-leaf-fall { animation: leaf-fall 7s linear infinite; }
+.animate-orbit     { animation: orbit 22s linear infinite; }
+.animate-halo      { animation: halo 3.5s ease-in-out infinite; }
+.playing .animate-sway      { animation-duration: 2.6s; }
+.playing .animate-leaf-fall { animation-duration: 4.5s; }
+
+/* looping transforms stay on the GPU so a page switch doesn't stall them */
+.animate-float-up,
+.animate-leaf-fall,
+.animate-orbit,
+.animate-halo,
+.animate-sway,
+.animate-spin-slow {
+  will-change: transform;
+  backface-visibility: hidden;
+}

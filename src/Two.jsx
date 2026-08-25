@@ -19,7 +19,7 @@ const Two = () => {
       className=""
       onContextMenu={handleContextMenu}
     >
-      <div className="p-6 rounded-2xl shadow-xl bg-white/40 backdrop-blur-md border border-white/20">
+      <div className="w-full max-w-sm p-5 sm:p-6 rounded-2xl shadow-xl bg-white/40 backdrop-blur-md border border-white/20">
         <h2 className="text-lg font-semibold mb-4 text-gray-700">
           🎧 Now Playing  |  ⚠️ Wear Earbuds
         </h2>
@@ -34,7 +34,7 @@ const Two = () => {
               src={audioUrl}
               controls
               controlsList="nodownload noplaybackrate"
-              className="w-72"
+              className="w-full max-w-xs"
               preload="none"
             />
             <p className="text-sm mt-3 text-gray-500">

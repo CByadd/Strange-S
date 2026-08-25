@@ -26,7 +26,7 @@ const Three = () => {
       className=""
       onContextMenu={(e) => e.preventDefault()}
     >
-      <div className="p-6 rounded-2xl bg-white/40 backdrop-blur-md shadow-xl border border-white/20">
+      <div className="w-full max-w-sm p-5 sm:p-6 rounded-2xl bg-white/40 backdrop-blur-md shadow-xl border border-white/20">
         <h2 className="text-lg font-semibold mb-4 text-gray-700 text-center">
           🎬 Fullscreen Video Player
         </h2>
@@ -37,8 +37,8 @@ const Three = () => {
           controls
           controlsList="nodownload noremoteplayback"
           disablePictureInPicture
-          className="rounded-xl w-80 cursor-pointer"
-          preload="metadata"
+          className="rounded-xl w-full max-w-xs cursor-pointer"
+          preload="none"
         />
         <p className="text-sm mt-3 text-gray-500 text-center">
           Tap play — video will open fullscreen.
